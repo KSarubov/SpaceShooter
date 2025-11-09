@@ -1,0 +1,30 @@
+# Unity generated items
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+# Visual Studio / Rider generated files
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+.idea/
+# Builds
+*.apk
+*.xap
+*.exe
+*.dll
+*.mdb
+*.pdb
+# macOS
+.DS_Store
+# Custom folders (if you have them)
+# /MyCustomLogs/
